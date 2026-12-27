@@ -1,0 +1,23 @@
+# 원자료 및 개별 응답은 저장소에 포함하지 않음
+data/
+raw/
+outputs/
+*.xlsx
+*.xls
+*.csv
+*.tsv
+*.sav
+*.rds
+*.RData
+*.rda
+*.zip
+*.pdf
+.Rhistory
+.Rproj.user/
+.Renviron
+.env
+.venv/
+__pycache__/
+.DS_Store
+Thumbs.db
+Rplots.pdf
